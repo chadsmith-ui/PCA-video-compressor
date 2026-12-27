@@ -9,4 +9,4 @@ pip install opencv-python numpy
 
 [Run the compressor](pca_algorithm.py)
 
-<p>AI Disclosure: I used AI to help me with the documentation of OpenCV</p>
+<p>**AI Disclosure: I used AI to help me with the documentation of OpenCV</p>
