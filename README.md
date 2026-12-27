@@ -3,9 +3,9 @@ A video compressing algorithm I coded myself using principle component analysis 
 
 <p>To run: download the file and make sure you install OpenCV and Numpy:</p>
 
-'''
+```
 pip install opencv-python numpy
-'''
+```
 
 [Run the compressor](pca_algorithm.py)
 
